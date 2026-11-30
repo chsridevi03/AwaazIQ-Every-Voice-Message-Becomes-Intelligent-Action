@@ -1,0 +1,6 @@
+{
+  "name": "AwaazIQ",
+  "description": "Every Voice Message Becomes Intelligent Action — Multilingual agricultural voice intelligence platform with a connected Voice Context Graph, crop incident timelines, and expert review reports.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
